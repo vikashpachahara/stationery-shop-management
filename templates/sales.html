@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Sales History</h2>
+
+<table border="1">
+<tr>
+    <th>Sale ID</th>
+    <th>Product</th>
+    <th>Quantity Sold</th>
+    <th>Total Price</th>
+</tr>
+
+{% for s in sales %}
+<tr>
+    <td>{{ s[0] }}</td>
+    <td>{{ s[1] }}</td>
+    <td>{{ s[2] }}</td>
+    <td>₹{{ s[3] }}</td>
+</tr>
+{% endfor %}
+</table>
+
+{% endblock %}

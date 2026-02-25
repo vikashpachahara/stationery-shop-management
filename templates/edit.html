@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Edit Product</h2>
+
+<form method="POST">
+    Name:
+    <input type="text" name="name" value="{{ product[1] }}"><br><br>
+
+    Price:
+    <input type="number" name="price" value="{{ product[2] }}"><br><br>
+
+    Quantity:
+    <input type="number" name="quantity" value="{{ product[3] }}"><br><br>
+
+    <button type="submit">Update Product</button>
+</form>
+{% endblock %}

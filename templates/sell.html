@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Sell Product</h2>
+
+<p><b>Name:</b> {{ product[1] }}</p>
+<p><b>Price:</b> ₹{{ product[2] }}</p>
+<p><b>Available Stock:</b> {{ product[3] }}</p>
+
+<form method="POST">
+    <label>Quantity:</label>
+    <input type="number" name="quantity" min="1" required>
+    <br><br>
+    <button class="btn btn-success" type="submit">Generate Bill</button>
+</form>
+{% endblock %}

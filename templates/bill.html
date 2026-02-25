@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div style="text-align:center;">
+    <img src="{{ url_for('static', filename='logo.png') }}" height="80">
+</div>
+<h2>Bill</h2>
+
+<p><b>Product:</b> {{ product[1] }}</p>
+<p><b>Price:</b> ₹{{ product[2] }}</p>
+<p><b>Quantity:</b> {{ qty }}</p>
+
+<hr>
+
+<h3>Total Amount: ₹{{ total }}</h3>
+
+<button onclick="window.print()">🖨️ Print</button>
+{% endblock %}

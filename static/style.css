@@ -1,0 +1,46 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 70%;
+}
+
+th, td {
+    padding: 8px;
+    text-align: center;
+}
+
+a {
+    margin-right: 10px;
+}
+
+.bill-box {
+    width: 400px;
+    margin: auto;
+    padding: 20px;
+    border: 2px solid black;
+}
+
+.bill-box h2 {
+    text-align: center;
+}
+
+.bill-box table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.bill-box th, .bill-box td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center;
+}
+
+@media print {
+    button {
+        display: none;
+    }
+}
